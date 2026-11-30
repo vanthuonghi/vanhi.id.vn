@@ -2,7 +2,7 @@
   <div style="max-width:800px;margin:0 auto;padding:0 20px 20px;text-align:center">
     <h4 style="font-size:16px;margin-bottom:8px">📩 Nhận cập nhật từ Văn Hỉ</h4>
     <p style="color:var(--muted);font-size:14px;margin-bottom:14px">AI Agent, tự động hóa & năng suất — gửi thẳng vào email bạn</p>
-    {{ partial "email-form.html" . }}
+    {{ if not .IsHome }}{{ partial "email-form.html" . }}{{ end }}
   </div>
   <div class="footer-inner">
     <div class="footer-col">
@@ -22,6 +22,7 @@
       <a href="https://www.youtube.com/@vanhi2024" target="_blank">YouTube</a>
       <a href="https://iqplus.education/vi/course/lam-chu-hermes-agent-xay-dung-doi-ngu-lam-viec-thay-ban" target="_blank">Khóa Hermes Agent</a>
       <a href="https://speedreading.vn/sp-online" target="_blank">Khóa Speed Reading</a>
+      <a href="/offline">Buổi offline TP.HCM</a>
     </div>
   </div>
   <div class="footer-copy">

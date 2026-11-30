@@ -7,6 +7,7 @@
   {{ range .Pages.ByDate.Reverse }}
     <li>
       <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{ with .Description }}<p class="post-desc">{{ . }}</p>{{ else }}{{ with .Summary }}<p class="post-desc">{{ . | plainify | truncate 150 }}</p>{{ end }}{{ end }}
       <span class="date">{{ .Date.Format "02/01/2006" }}</span>
     </li>
   {{ end }}

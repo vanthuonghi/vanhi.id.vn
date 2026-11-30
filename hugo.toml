@@ -1,6 +1,6 @@
 baseURL = "https://vanhi.id.vn/"
 languageCode = "vi-vn"
-title = "Văn Hỉ — AI Agent, Tự động hóa & Năng suất cho SME Việt Nam"
+title = "Văn Hỉ"
 theme = "vanhi-minimal"
 buildFuture = true
 enableRobotsTXT = true
@@ -13,7 +13,7 @@ enableRobotsTXT = true
 [params]
   description = "Văn Hỉ chia sẻ kiến thức về AI Agent, tự động hóa công việc, Hermes Agent và công cụ năng suất cho chủ doanh nghiệp nhỏ tại Việt Nam."
   author = "Văn Hỉ"
-  ogImage = "https://vanhi.id.vn/og-image.svg"
+  ogImage = "https://vanhi.id.vn/og-image.png"
   favicon = "favicon.svg"
   mainSections = ["blog", "youtube"]
 

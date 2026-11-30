@@ -1,8 +1,13 @@
 <form class="lead-form" id="leadForm" action="https://crm.speedreading.vn/?fluentcrm=1&route=contact&hash=8542ba92-3bca-46fb-baee-1371d1899a36" method="POST">
   <input type="hidden" name="source" value="vanhi.id.vn" />
   <input type="email" name="email" placeholder="Nhập email của bạn..." required />
+  <select name="quan_tam" aria-label="Bạn quan tâm nhất đến việc gì?">
+    <option value="ai-agent">Dùng AI Agent để bớt việc lặp lại</option>
+    <option value="doc-nhanh">Đọc nhanh hơn, hiểu sâu hơn</option>
+    <option value="ca-hai">Cả hai</option>
+  </select>
   <input type="hidden" name="first_name" value="" />
-  <button type="submit">Đăng ký</button>
+  <button type="submit">Gửi cho tôi hướng dẫn</button>
 </form>
 <p class="lead-note">📩 Không spam. Hủy bất cứ lúc nào.</p>
 
@@ -23,6 +28,7 @@ document.getElementById('leadForm')?.addEventListener('submit', async function(e
         email: email.value,
         source: 'vanhi.id.vn',
         first_name: '',
+        quan_tam: this.querySelector('select[name="quan_tam"]')?.value || '',
         status: 'subscribed'
       })
     });
