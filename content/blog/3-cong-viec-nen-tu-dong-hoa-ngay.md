@@ -1,10 +1,10 @@
 ---
-title: "3 Công Việc Doanh Nghiệp Nhỏ Nên Tự Động Hóa Ngay"
-description: "Bạn đang tốn hàng chục giờ mỗi tuần cho những việc lặp đi lặp lại? Đây là 3 công việc đầu tiên bạn nên giao cho AI Agent để tiết kiệm thời gian và tăng doanh thu."
+title: "3 việc nên tự động hóa khi doanh nghiệp mới dùng AI Agent"
+description: "Cách chọn việc tự động hóa đầu tiên trong chăm sóc khách, đăng bài mạng xã hội và theo dõi khách tiềm năng."
 date: 2026-11-03
 ---
 
-<img src="https://github.com/vanthuonghi/hinh-bang-code/raw/main/gallery/3-cong-viec-nen-tu-dong-hoa-ngay-20261102080402.png" width="600" style="max-width:100%;border-radius:12px;margin:20px 0" alt="3 công việc nên tự động hóa ngay">
+<img src="https://raw.githubusercontent.com/vanthuonghi/hinh-bang-code/main/gallery/3-cong-viec-nen-tu-dong-hoa-ngay-20261102080402.png" width="600" style="max-width:100%;border-radius:12px;margin:20px 0" alt="3 công việc nên tự động hóa ngay">
 
 ## Mở đầu
 

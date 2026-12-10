@@ -1,5 +1,5 @@
 ---
-title: "📋 Template Workflow Hermes Agent"
+title: "Template Workflow Hermes Agent"
 description: "Các mẫu quy trình làm việc sẵn có cho Hermes Agent"
 icon: "📋"
 weight: 2

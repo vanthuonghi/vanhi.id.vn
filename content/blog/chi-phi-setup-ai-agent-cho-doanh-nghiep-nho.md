@@ -1,6 +1,6 @@
 ---
-title: "Chi phí setup AI Agent cho doanh nghiệp nhỏ"
-description: "AI Agent không còn là thứ xa xỉ chỉ dành cho doanh nghiệp lớn. Hỉ chia sẻ chi phí thực tế để setup AI Agent cho doanh nghiệp nhỏ, từ бесплат đến gói cao cấp."
+title: "Chi phí triển khai AI Agent cho doanh nghiệp nhỏ"
+description: "Các khoản chi phí cần tính khi triển khai AI Agent, từ mô hình và máy chủ đến công cụ quản lý và thời gian vận hành."
 date: 2026-11-06
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "🤖 Hermes AI Agent — Nhân Sự Toàn Năng"
-description: "Xây dựng đội ngũ AI Agent làm việc 24/7 — marketing, content, sales, research"
+title: "Triển khai Hermes Agent cho đội ngũ AI"
+description: "Tìm hiểu cách Văn Hỉ phân vai cho Hermes Agent trong nghiên cứu, nội dung, marketing và bán hàng, cùng lộ trình bắt đầu thực hành."
 weight: 1
 ---
 
@@ -34,5 +34,6 @@ Tôi đang vận hành đội 10 profile Hermes cho Marketing & Sales:
 
 ## Bắt đầu với Hermes
 
-👉 **[Khóa học Nhân Sự Toàn Năng Hermes — 239K](https://speedreading.vn/ahermes)**  
-Học cách xây dựng đội AI Agent đầu tiên của bạn.
+- [Khóa Làm chủ Hermes Agent trên IQPLUS](https://iqplus.education/vi/course/lam-chu-hermes-agent-xay-dung-doi-ngu-lam-viec-thay-ban) — xem nội dung, lịch và học phí tại trang đăng ký.
+- [Dịch vụ cài đặt Hermes và trợ lý AI](/sp) — tìm hiểu lựa chọn được hỗ trợ thiết lập.
+- [Tài liệu và video Hermes Agent cho người mới](/tt) — bắt đầu theo nhịp của bạn.

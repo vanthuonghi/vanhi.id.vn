@@ -1,0 +1,50 @@
+workshops:
+  - title: Nhân viên ảo đầu tiên trong 90 phút
+    format: Trực tuyến miễn phí
+    description: Làm quen với AI Agent qua một công việc thực tế. Xem cách giao việc, xem lại kết quả và điều chỉnh khi cần.
+    image: workshop-online.jpg
+    width: 900
+    height: 508
+    url: https://iqplus.education/vi/course/nhan-vien-ao-dau-tien-chua-biet-ai-van-lam-duoc-trong-90-phut
+    action: Xem lịch workshop online
+  - title: Thực hành AI Agent tại TP.HCM
+    format: Workshop trực tiếp miễn phí
+    description: Mang laptop và một việc bạn đang làm lặp lại. Cùng thực hành dựng AI Agent và trao đổi những chỗ bạn đang vướng.
+    image: offline-mien-phi.jpg
+    width: 900
+    height: 508
+    url: /off
+    action: Xem lịch workshop TP.HCM
+courses:
+  - title: Làm chủ Hermes Agent
+    format: Khóa học trực tuyến
+    description: Học cách thiết lập Hermes, giao việc theo lịch và tổ chức nhiều AI Agent cho một quy trình có bước kiểm tra kết quả.
+    image: nhan-su-toan-nang-hermes.jpg
+    width: 1200
+    height: 676
+    url: https://iqplus.education/vi/course/lam-chu-hermes-agent-xay-dung-doi-ngu-lam-viec-thay-ban
+    action: Xem khóa học Hermes Agent
+  - title: Speed Reading qua Zoom
+    format: Lớp trực tuyến · 7 buổi
+    description: Luyện đọc theo cụm từ, nắm ý chính và theo dõi cả tốc độ lẫn mức độ hiểu qua từng buổi.
+    image: speed-reading.jpg
+    width: 900
+    height: 508
+    url: https://speedreading.vn/sp-online
+    action: Xem lớp đọc nhanh qua Zoom
+  - title: Video tự học Speed Reading
+    format: Video tự học
+    description: Xem lại kỹ thuật và luyện tập theo lịch của bạn. Phù hợp nếu bạn khó sắp xếp giờ học cố định.
+    image: video-tu-hoc.jpg
+    width: 1200
+    height: 676
+    url: https://speedreading.vn/sp-video
+    action: Xem bộ video đọc nhanh
+  - title: Coaching 1:1 cùng Văn Hỉ
+    format: Đồng hành trong một năm
+    description: Nhận hướng dẫn theo mục tiêu cá nhân, từ luyện đọc đến áp dụng AI vào công việc hằng ngày.
+    image: coaching-1-nam.jpg
+    width: 1200
+    height: 676
+    url: https://speedreading.vn/coach
+    action: Xem chương trình coaching

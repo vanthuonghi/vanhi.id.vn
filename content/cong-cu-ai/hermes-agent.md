@@ -1,6 +1,6 @@
 ---
-title: "🤖 Hermes Agent"
-description: "AI Agent mã nguồn mở — tự động hóa mọi công việc trên máy tính"
+title: "Hermes Agent là gì? Công cụ AI mã nguồn mở"
+description: "Tìm hiểu Hermes Agent của Nous Research, các ứng dụng thực tế và nơi xem tài liệu chính thức để bắt đầu."
 icon: "🤖"
 weight: 1
 link: "https://hermes-agent.nousresearch.com"
@@ -17,3 +17,9 @@ link: "https://hermes-agent.nousresearch.com"
 - Kết nối Telegram, email
 
 **Cài đặt:** macOS, Windows, Linux
+
+## Bắt đầu học và triển khai
+
+- [Video Hermes Agent miễn phí cho người mới](/tt)
+- [Ví dụ tổ chức đội AI với Hermes Agent](/giai-phap/hermes-agent/)
+- [Checklist xây dựng đội AI Agent đầu tiên](/qua-tang/checklist-ai-agent/)

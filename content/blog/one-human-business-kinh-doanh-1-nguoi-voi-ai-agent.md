@@ -1,12 +1,12 @@
 ---
-title: "One-Human Business - Kinh doanh 1 người với AI Agent"
-description: "Công ty bạn chỉ có 1 người? AI Agent là 'đội tình nguyện viên' không giới hạn và không cần lươn tiền. Hỉ chỉ chalk cách biến 1 người thành 10 người chỉ với một trạm làm việc."
+title: "One-Human Business: Kinh doanh một người với AI Agent"
+description: "Lộ trình chọn một việc lặp lại, xây quy trình AI Agent đầu tiên và đánh giá kết quả cho người kinh doanh một mình."
 date: 2026-12-01
 ---
 
 Nhiều người nghĩ 'doanh nghiệp nhỏ' nghĩa là 'cần thuê thêm người'. Còn Hỉ thấy khác: một người, một AI Agent, và một laptops - đó đủ để đi xa.
 
-Bài viết này chalk cách Hỉ xây dựng **One-Human Business** (kinh doanh 1 người + AI) - mô hình áp dụng cho visitor doanh nghiệp nhỏ, freelancer, hoặc bất kỳ ai muốn tăng sức mạnh mà không gia tăng chi phí nhân sự.
+Bài viết này chia sẻ cách Hỉ xây dựng **One-Human Business** (kinh doanh 1 người + AI) - mô hình áp dụng cho chủ doanh nghiệp nhỏ, freelancer, hoặc bất kỳ ai muốn tăng sức mạnh mà không gia tăng chi phí nhân sự.
 
 
 <img src="https://raw.githubusercontent.com/vanthuonghi/hinh-bang-code/main/gallery/one-human-business-kinh-doanh-1-nguoi-voi-ai-age-20261201121747.png" width="600" style="max-width:100%;border-radius:12px;margin:20px 0" alt="One-Human Business - Kinh doanh 1 người với AI Agent">
@@ -47,7 +47,7 @@ Chọn chủ đề cần thiết nhất nhưng rủi ro thấp nhất. Ví dụ:
 - Process: AI Agent phân loại, trả lời dựa trên script
 - Output: phản hồi tức thời
 
-**Ngày 3: Chạy thử và ghé thăm**  
+**Ngày 3: Chạy thử và kiểm tra**
 Đưa vào thực tế với một nhóm nhỏ khách. Theo dõi:
 - Số tin nhắn trả lời
 - Số lỗi

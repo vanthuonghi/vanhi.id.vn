@@ -1,7 +1,6 @@
 # Cloudflare Pages cache rules
 /*
   Cache-Control: public, max-age=3600, s-maxage=86400
-  X-Robots-Tag: index, follow
 
 /css/*
   Cache-Control: public, max-age=31536000, immutable
@@ -17,3 +16,15 @@
 
 /robots.txt
   Cache-Control: public, max-age=86400
+
+/10v
+  X-Robots-Tag: noindex
+
+/10v.html
+  X-Robots-Tag: noindex
+
+/spm
+  X-Robots-Tag: noindex
+
+/spm.html
+  X-Robots-Tag: noindex

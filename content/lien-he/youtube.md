@@ -1,5 +1,5 @@
 ---
-title: "📺 YouTube — Văn Hỉ Official"
+title: "YouTube — Văn Hỉ Official"
 description: "Đăng ký kênh YouTube để xem video mới nhất về AI Agent"
 icon: "📺"
 weight: 1

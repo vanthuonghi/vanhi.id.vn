@@ -1,5 +1,5 @@
 ---
-title: "⚡ Hệ thống Blog AI Tự động"
+title: "Hệ thống Blog AI Tự động"
 description: "Tự động nghiên cứu, viết và đăng blog hàng ngày bằng AI Agent"
 weight: 2
 ---

@@ -1,5 +1,5 @@
 ---
-title: "💬 Zalo"
+title: "Zalo"
 description: "Kết nối qua Zalo"
 icon: "💬"
 weight: 2
