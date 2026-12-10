@@ -1,6 +1,6 @@
 <header class="site-header">
   <div class="header-inner">
-    <a href="{{ .Site.Home.RelPermalink }}" class="logo">Văn <span>Hỉ</span></a>
+    <a href="{{ .Site.Home.RelPermalink }}" class="logo">{{ if .IsHome }}<span class="home-monogram" aria-hidden="true">VH</span>{{ end }}Văn <span>Hỉ</span></a>
     <nav class="nav" aria-label="Điều hướng chính">
       {{ range .Site.Menus.main }}
         {{ $page := site.GetPage .URL }}
@@ -8,5 +8,6 @@
         <a href="{{ $page.RelPermalink }}"{{ if $current }} aria-current="page"{{ else if and (not $page.IsHome) (eq $.Section $page.Section) }} class="active"{{ end }}>{{ .Name }}</a>
       {{ end }}
     </nav>
+    {{ if .IsHome }}<a class="home-header-contact" href="https://zalo.me/0899320202">Nhắn Zalo <span aria-hidden="true">→</span></a>{{ end }}
   </div>
 </header>
