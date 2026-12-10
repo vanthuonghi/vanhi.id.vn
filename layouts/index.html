@@ -2,34 +2,39 @@
 {{ $home := .Site.Data.trang_chu }}
 <section class="home-hero" aria-labelledby="home-title">
   <div class="home-hero-copy">
-    <p class="home-label">Học thực hành cùng Văn Hỉ</p>
+    <p class="home-eyebrow">Học thực hành cùng Văn Hỉ</p>
     <h1 id="home-title">AI Agent cho công việc.<br><em>Đọc nhanh để học sâu.</em></h1>
-    <p>Thực hành tự động hóa công việc với AI Agent và rèn kỹ năng đọc hiểu. Dành cho chủ doanh nghiệp nhỏ, người làm nội dung và người muốn làm chủ cách mình học và làm việc.</p>
+    <p>Tự động hóa việc lặp lại với AI Agent và rèn kỹ năng đọc hiểu. Học qua bài tập thực tế dành cho chủ doanh nghiệp nhỏ và người làm nội dung.</p>
     <div class="home-actions">
       <a class="home-button" href="#mien-phi">Xem workshop miễn phí <span aria-hidden="true">↓</span></a>
       <a class="home-button home-button-outline" href="#khoa-hoc">Khám phá khóa học</a>
     </div>
   </div>
-  <figure class="home-portrait">
-    <img src="{{ "img/khoa-hoc/chan-dung-van-hi.jpg" | relURL }}" alt="Chân dung Văn Hỉ" width="640" height="640" fetchpriority="high">
-    <figcaption><strong>Văn Hỉ</strong><a href="https://www.youtube.com/@vanhi2024">YouTube <span aria-hidden="true">→</span></a></figcaption>
-  </figure>
+  <div class="home-visual">
+    <figure class="home-portrait">
+      <img src="{{ "img/khoa-hoc/chan-dung-van-hi.jpg" | relURL }}" alt="Chân dung Văn Hỉ" width="640" height="640" fetchpriority="high">
+      <figcaption><div><strong>Văn Hỉ</strong><small>AI Agent &amp; Speed Reading</small></div><a href="https://www.youtube.com/@vanhi2024">YouTube <span aria-hidden="true">→</span></a></figcaption>
+    </figure>
+  </div>
 </section>
 
 <section class="home-section" aria-labelledby="home-paths">
   <div class="home-heading"><h2 id="home-paths">Bạn muốn bắt đầu từ đâu?</h2></div>
   <div class="home-paths">
     <article>
+      <span class="home-path-icon home-icon-workflow" aria-hidden="true"><i></i></span>
       <h3>Tự động hóa với AI Agent</h3>
       <p>Chọn việc đầu tiên để giao cho AI, từ chăm sóc khách hàng đến soạn nội dung.</p>
       <a class="home-link" href="{{ "blog/bat-dau-voi-ai-agent-tu-dau-lo-trinh-7-ngay/" | relURL }}">Đọc lộ trình 7 ngày <span aria-hidden="true">→</span></a>
     </article>
     <article>
+      <span class="home-path-icon home-icon-hermes" aria-hidden="true"><i></i></span>
       <h3>Học Hermes Agent</h3>
       <p>Tìm hiểu cách tổ chức các trợ lý AI theo vai trò và kiểm tra công việc chúng thực hiện.</p>
       <a class="home-link" href="{{ "giai-phap/hermes-agent/" | relURL }}">Khám phá giải pháp Hermes <span aria-hidden="true">→</span></a>
     </article>
     <article>
+      <span class="home-path-icon home-icon-reading" aria-hidden="true"><i></i></span>
       <h3>Luyện đọc nhanh</h3>
       <p>Rèn khả năng nắm ý chính để đọc tài liệu, học kỹ năng mới và kiểm tra kết quả do AI tạo.</p>
       <a class="home-link" href="{{ "blog/vi-sao-hoc-doc-nhanh-truoc-khi-giao-viec-cho-ai-agent/" | relURL }}">Đọc về Speed Reading và AI <span aria-hidden="true">→</span></a>
