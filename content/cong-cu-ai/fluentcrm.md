@@ -1,5 +1,5 @@
 ---
-title: "📧 FluentCRM Pro"
+title: "FluentCRM Pro"
 description: "Email marketing & CRM trên WordPress — quản lý khách hàng tự động"
 icon: "📧"
 weight: 2

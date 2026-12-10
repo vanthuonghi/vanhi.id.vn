@@ -42,3 +42,7 @@ AI Agent không phải phép màu, mà là công cụ để giải phóng thời
 
 ---
 *Văn Hỉ — vanhi.id.vn*
+
+### Chọn quy trình để chạy thử
+
+Bạn có thể bắt đầu từ [chăm sóc khách hàng](/blog/tu-dong-hoa-cham-soc-khach-hang-24-7-voi-ai-agent/) hoặc [trả lời tin nhắn trên Zalo OA](/blog/tich-hop-ai-agent-voi-zalo-oa/). Xem [cách dự trù chi phí triển khai AI Agent](/blog/chi-phi-setup-ai-agent-cho-doanh-nghiep-nho/) trước khi chọn công cụ.

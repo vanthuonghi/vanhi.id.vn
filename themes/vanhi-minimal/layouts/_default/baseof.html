@@ -3,9 +3,10 @@
 <head>
   {{- partial "head.html" . }}
 </head>
-<body>
+<body{{ if .IsHome }} class="home-page"{{ end }}>
+  <a class="skip-link" href="#noi-dung">Đi đến nội dung</a>
   {{- partial "header.html" . }}
-  <main>
+  <main id="noi-dung">
     <div class="container">
       {{- block "main" . }}{{ end }}
     </div>

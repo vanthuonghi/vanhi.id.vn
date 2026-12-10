@@ -1,5 +1,5 @@
 ---
-title: "🏆 Rewardful — Affiliate Platform"
+title: "Rewardful — Affiliate Platform"
 description: "Nền tảng quản lý chương trình affiliate — 20% lifetime recurring"
 icon: "🏆"
 weight: 3

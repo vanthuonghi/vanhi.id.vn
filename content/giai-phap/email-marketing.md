@@ -1,5 +1,5 @@
 ---
-title: "📧 Email Marketing Automation"
+title: "Email Marketing Automation"
 description: "Kết hợp Hermes Agent với WordPress + FluentCRM Pro để chạy email tự động"
 weight: 3
 ---

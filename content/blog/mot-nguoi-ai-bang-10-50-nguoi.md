@@ -1,10 +1,10 @@
 ---
-title: "Một Người + AI = 10-50 Người — Có Thật Không?"
-description: "Bạn có tin một người với AI có thể làm việc hiệu quả bằng 10-50 người không? Bài viết này giải thích cơ chế, giới hạn và cách áp dụng thực tế cho doanh nghiệp nhỏ."
+title: "AI Agent giúp một người làm được bao nhiêu việc?"
+description: "Xem cách đánh giá năng suất, công việc có thể giao cho AI Agent và những giới hạn khi dùng AI để mở rộng doanh nghiệp nhỏ."
 date: 2026-11-03
 ---
 
-<img src="https://github.com/vanthuonghi/hinh-bang-code/raw/main/gallery/mot-nguoi-ai-10-50-nguoi-20261103120357.png" width="600" style="max-width:100%;border-radius:12px;margin:20px 0" alt="Một người + AI = 10-50 người">
+<img src="https://raw.githubusercontent.com/vanthuonghi/hinh-bang-code/main/gallery/mot-nguoi-ai-10-50-nguoi-20261103120357.png" width="600" style="max-width:100%;border-radius:12px;margin:20px 0" alt="Một người + AI = 10-50 người">
 
 ## Mở đầu
 

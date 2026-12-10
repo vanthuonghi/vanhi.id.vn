@@ -67,3 +67,7 @@ Hỉ không cần anh chủ spa trở thành kỹ sư. Hỉ chỉ cần anh ch�
 Một việc, chạy ngon, rồi mới thêm việc nữa. Đó là cách Hỉ làm, và cũng là cách Hỉ dạy khách làm.
 
 Nếu anh đang gánh việc lặp lại mỗi ngày và muốn Hỉ chỉ đâu là việc nên giao đầu tiên, nhắn cho Hỉ nhé. Hỉ sẽ cùng anh chọn đúng việc, rồi cùng đi 7 ngày đó.
+
+### Khi quy trình đầu tiên đã chạy
+
+Xem [7 bước triển khai AI Agent cho doanh nghiệp nhỏ](/blog/7-buoc-trien-khai-ai-agent-cho-doanh-nghiep-nho/) để chọn tiêu chí kiểm thử trước khi mở rộng. Nếu bạn mới tìm hiểu Hermes, xem [lộ trình video tiếng Việt cho người mới](/tt).

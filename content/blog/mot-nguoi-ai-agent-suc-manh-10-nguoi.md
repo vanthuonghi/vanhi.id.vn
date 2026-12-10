@@ -1,6 +1,6 @@
 ---
-title: "Một người + AI Agent = sức mạnh 10 người"
-description: "Một chủ doanh nghiệp nhỏ với AI Agent có thể làm việc như một đội 10 người. Hỉ chia sẻ cách tận dụng đòn bẩy AI để nhân lên năng suất mà không cần thuê thêm nhân viên."
+title: "Cách phân vai cho đội AI Agent trong doanh nghiệp một người"
+description: "Ví dụ phân công AI Agent cho nghiên cứu, nội dung, bán hàng và chăm sóc khách hàng trong doanh nghiệp nhỏ."
 date: 2026-11-08
 ---
 

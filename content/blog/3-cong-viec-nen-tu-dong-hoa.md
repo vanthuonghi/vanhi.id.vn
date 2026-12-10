@@ -1,6 +1,6 @@
 ---
-title: "3 công việc nên tự động hóa ngay trong doanh nghiệp nhỏ"
-description: "3 công việc lặp đi lặp lại mà doanh nghiệp nhỏ nên tự động hóa ngay với AI Agent để tiết kiệm thời gian và tăng doanh số."
+title: "3 quy trình chăm sóc khách hàng nên tự động hóa"
+description: "Dùng AI Agent để trả lời câu hỏi thường gặp, theo dõi khách tiềm năng và nhắc lịch hẹn cho doanh nghiệp nhỏ."
 date: 2026-11-05
 ---
 

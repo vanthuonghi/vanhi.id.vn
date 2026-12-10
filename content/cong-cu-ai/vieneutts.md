@@ -1,5 +1,5 @@
 ---
-title: "🗣️ VieNeuTTS — TTS Tiếng Việt Miễn Phí"
+title: "VieNeuTTS — TTS Tiếng Việt Miễn Phí"
 description: "Text-to-Speech tiếng Việt chất lượng cao, 20 giọng đọc, chạy local"
 icon: "🗣️"
 weight: 4

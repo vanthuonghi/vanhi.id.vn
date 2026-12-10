@@ -1,5 +1,5 @@
 ---
-title: "✈️ Telegram"
+title: "Telegram"
 description: "Kết nối qua Telegram"
 icon: "✈️"
 weight: 4

@@ -1,48 +1,44 @@
-<form class="lead-form" id="leadForm" action="https://crm.speedreading.vn/?fluentcrm=1&route=contact&hash=8542ba92-3bca-46fb-baee-1371d1899a36" method="POST">
-  <input type="hidden" name="source" value="vanhi.id.vn" />
-  <input type="email" name="email" placeholder="Nhập email của bạn..." required />
-  <select name="quan_tam" aria-label="Bạn quan tâm nhất đến việc gì?">
-    <option value="ai-agent">Dùng AI Agent để bớt việc lặp lại</option>
-    <option value="doc-nhanh">Đọc nhanh hơn, hiểu sâu hơn</option>
-    <option value="ca-hai">Cả hai</option>
+<form class="lead-form" action="https://crm.speedreading.vn/?fluentcrm=1&route=contact&hash=8542ba92-3bca-46fb-baee-1371d1899a36" method="POST">
+  <input type="hidden" name="source" value="vanhi.id.vn">
+  <input type="hidden" name="first_name" value="">
+  <input type="email" name="email" aria-label="Địa chỉ email" placeholder="Địa chỉ email của bạn" autocomplete="email" required>
+  <select name="quan_tam" aria-label="Chủ đề bạn quan tâm">
+    <option value="ai-agent">Tự động hóa với AI Agent</option>
+    <option value="doc-nhanh">Luyện đọc nhanh</option>
+    <option value="ca-hai">Cả hai chủ đề</option>
   </select>
-  <input type="hidden" name="first_name" value="" />
   <button type="submit">Gửi cho tôi hướng dẫn</button>
+  <p class="lead-status" role="status"></p>
 </form>
-<p class="lead-note">📩 Không spam. Hủy bất cứ lúc nào.</p>
+<p class="lead-note">Bạn có thể hủy đăng ký qua email.</p>
 
 <script>
-document.getElementById('leadForm')?.addEventListener('submit', async function(e) {
-  e.preventDefault();
-  const btn = this.querySelector('button');
-  const email = this.querySelector('input[name="email"]');
-  const originalText = btn.textContent;
-  btn.textContent = 'Đang gửi...';
-  btn.disabled = true;
+{
+  const form = document.currentScript.previousElementSibling.previousElementSibling;
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const button = form.querySelector('button');
+    const status = form.querySelector('.lead-status');
+    button.disabled = true;
+    status.textContent = 'Đang gửi…';
 
-  try {
-    const resp = await fetch(this.action, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        email: email.value,
-        source: 'vanhi.id.vn',
-        first_name: '',
-        quan_tam: this.querySelector('select[name="quan_tam"]')?.value || '',
-        status: 'subscribed'
-      })
-    });
-    const data = await resp.json();
-    if (data.success) {
-      btn.textContent = '✅ Đã đăng ký!';
-      email.value = '';
-    } else {
-      btn.textContent = '❌ Lỗi, thử lại';
-      setTimeout(() => { btn.textContent = originalText; btn.disabled = false; }, 2000);
+    try {
+      const fields = new FormData(form);
+      fields.set('status', 'subscribed');
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(fields))
+      });
+      const result = await response.json();
+      if (!response.ok || !result.success) throw new Error('Subscription failed');
+      form.reset();
+      status.textContent = 'Bạn đã đăng ký thành công.';
+    } catch {
+      status.textContent = 'Chưa gửi được email. Bạn có thể thử lại hoặc hỏi qua Zalo.';
+    } finally {
+      button.disabled = false;
     }
-  } catch(e) {
-    btn.textContent = '❌ Lỗi kết nối';
-    setTimeout(() => { btn.textContent = originalText; btn.disabled = false; }, 2000);
-  }
-});
+  });
+}
 </script>

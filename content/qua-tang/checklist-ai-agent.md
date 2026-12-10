@@ -1,5 +1,5 @@
 ---
-title: "📄 Checklist: 10 Bước Xây Dựng Đội AI Agent Đầu Tiên"
+title: "Checklist: 10 Bước Xây Dựng Đội AI Agent Đầu Tiên"
 description: "Danh sách 10 bước để bắt đầu xây dựng đội ngũ AI Agent cho doanh nghiệp của bạn"
 icon: "📄"
 weight: 1

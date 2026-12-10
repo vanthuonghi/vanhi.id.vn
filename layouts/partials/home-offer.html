@@ -1,0 +1,9 @@
+<article class="home-offer">
+  <img src="{{ printf "img/khoa-hoc/%s" .image | relURL }}" width="{{ .width }}" height="{{ .height }}" loading="lazy" decoding="async" alt="">
+  <div class="home-offer-body">
+    <p class="home-label">{{ .format }}</p>
+    <h3>{{ .title }}</h3>
+    <p>{{ .description }}</p>
+    <a class="home-link" href="{{ .url }}">{{ .action }} <span aria-hidden="true">→</span></a>
+  </div>
+</article>

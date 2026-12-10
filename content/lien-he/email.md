@@ -1,5 +1,5 @@
 ---
-title: "📧 Email"
+title: "Email"
 description: "Gửi email trực tiếp cho Văn Hỉ"
 icon: "📧"
 weight: 3
