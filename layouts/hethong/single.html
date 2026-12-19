@@ -1,0 +1,57 @@
+{{ define "main" }}
+<article class="post-content hethong-page">
+  <h1>{{ .Title }}</h1>
+  <p class="post-meta">Cổng truy cập nhanh · Lưu trang này lại để mở hệ thống khi cần</p>
+
+  <div class="hethong-grid">
+    {{ range .Params.systems }}
+      <section class="card hethong-card">
+        <div class="hethong-icon" aria-hidden="true">{{ .icon }}</div>
+        {{ with .badge }}<span class="badge">{{ . }}</span>{{ end }}
+        <h3>{{ .name }}</h3>
+        <p>{{ .desc }}</p>
+        {{ with .points }}
+          <ul class="hethong-points">
+            {{ range . }}<li>{{ . }}</li>{{ end }}
+          </ul>
+        {{ end }}
+        <a class="cta hethong-cta" href="{{ .url }}" target="_blank" rel="noopener">Mở hệ thống →</a>
+        {{ with .note }}<p class="hethong-note">{{ . }}</p>{{ end }}
+      </section>
+    {{ end }}
+  </div>
+
+  <div class="post-body hethong-foot">
+    {{ .Content }}
+  </div>
+</article>
+
+<style>
+  .hethong-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 24px 0 8px;
+  }
+  .hethong-card { display: flex; flex-direction: column; }
+  .hethong-card .badge { align-self: flex-start; }
+  .hethong-icon { font-size: 34px; line-height: 1; margin-bottom: 10px; }
+  .hethong-card h3 { font-size: 19px; margin: 2px 0 8px; }
+  .hethong-card p { color: var(--muted); font-size: 14px; }
+  .hethong-points { list-style: none; margin: 12px 0 18px; padding: 0; }
+  .hethong-points li {
+    font-size: 14px; color: #d6d6d6; padding-left: 20px; position: relative; margin-bottom: 7px;
+  }
+  .hethong-points li::before {
+    content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700;
+  }
+  .hethong-cta { margin-top: auto; text-align: center; }
+  .hethong-note {
+    font-size: 12px; color: var(--muted); margin-top: 12px; padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+  .hethong-foot { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--border); }
+  .hethong-foot p { color: var(--muted); font-size: 14px; }
+  @media (max-width: 640px) {
+    .hethong-grid { grid-template-columns: 1fr; }
+    .post-content { padding: 22px 18px; }
+  }
+</style>
+{{ end }}
