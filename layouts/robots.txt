@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Trang cổng hệ thống nội bộ: không cho máy tìm kiếm lập chỉ mục
+# (trang này chứa liên kết tới các bảng điều hành riêng tư)
+Disallow: /hethong
+
+Sitemap: {{ "sitemap.xml" | absURL }}
