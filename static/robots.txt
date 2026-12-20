@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# Trang cổng hệ thống nội bộ: không cho máy tìm kiếm lập chỉ mục (đựng liên kết bảng điều hành riêng tư)
+Disallow: /hethong
+
+Sitemap: https://vanhi.id.vn/sitemap.xml
